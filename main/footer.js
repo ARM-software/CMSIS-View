@@ -1,7 +1,7 @@
 function writeHeader() {
-    document.write('Version 1.2.1-dev35');
+    document.write('Version 1.2.1-dev36');
 };
 
 function writeFooter()  {
-    document.write('Generated on Tue Dec 15 2026 14:25:01 for PROJECT_NAME           = CMSIS-View 1.2.1-dev35+gb2a2913. Copyright &copy; 2026 Arm Limited (or its affiliates). All rights reserved.');
+    document.write('Generated on Wed Dec 23 2026 13:31:02 for PROJECT_NAME           = CMSIS-View 1.2.1-dev36+g5f12797. Copyright &copy; 2026 Arm Limited (or its affiliates). All rights reserved.');
 };
